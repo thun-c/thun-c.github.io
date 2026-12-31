@@ -552,39 +552,99 @@ footer {
 /* SNS Links Fixed at Bottom Left */
 #social-links {
     position: fixed;
-    /* 画面に固定 */
     bottom: 20px;
-    /* 下から20px */
     left: 20px;
-    /* 左から20px */
     z-index: 1000;
-    /* 最前面に表示 */
-    display: flex;
-    /* アイコンを縦に並べるためにFlexboxを使用 */
-    flex-direction: column;
-    /* アイテムを縦方向に配置 */
-    gap: 15px;
-    /* アイコン間の垂直スペース */
+    width: 54px;
+    padding: 5px 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: #252525;
+    /* 暗いHeroの上でも輪郭が見えるようにする */
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: width 0.25s ease;
 }
 
 #social-links a {
-    display: inline-block;
-    /* Allows transforms */
-    transition: transform 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    height: 48px;
+    color: #f7f5f1;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
 }
 
-#social-links a:hover {
-    transform: scale(1.1);
-    /* Slightly enlarge on hover */
+#social-links a:hover,
+#social-links a:focus-visible {
+    background-color: #555;
 }
 
-#social-links img {
-    width: 32px;
-    /* アイコンの幅 */
-    height: 32px;
-    /* アイコンの高さ */
-    vertical-align: middle;
-    /* Align icons nicely if needed */
-    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
-    /* Add subtle shadow */
+#social-links a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: -4px;
+}
+
+#social-links svg {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    margin: 0 15px;
+    fill: currentColor;
+}
+
+#social-links span {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+/* キーボード操作時も、マウスを乗せたときと同じように広げる */
+#social-links:has(a:focus-visible) {
+    width: 140px;
+}
+
+#social-links:has(a:focus-visible) span {
+    opacity: 1;
+}
+
+/* タッチ操作では広がったまま残るため、マウスがある環境だけ広げる */
+@media (hover: hover) {
+    #social-links:hover {
+        width: 140px;
+    }
+
+    #social-links:hover span {
+        opacity: 1;
+    }
+}
+
+/* スマホではカード左の余白に収まる細さにする */
+@media (max-width: 768px) {
+    #social-links {
+        left: 6px;
+        bottom: 12px;
+        width: 46px;
+    }
+
+    #social-links a {
+        height: 44px;
+    }
+
+    #social-links svg {
+        margin: 0 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #social-links,
+    #social-links a,
+    #social-links span {
+        transition: none;
+    }
 }
