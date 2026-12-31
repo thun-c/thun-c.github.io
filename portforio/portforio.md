@@ -6,10 +6,16 @@ id: writing
 icon: portforio/img/icons/book.png
 ## Writing
 
+### AHC入門―見て、考えて、改善するAtCoder Heuristic Contest
+[https://gihyo.jp/book/2026/978-4-297-16085-2](https://gihyo.jp/book/2026/978-4-297-16085-2)
+![AHC入門](portforio/img/bigcards/bigcards_ahc_book.jpg){type=special}
+技術評論社 / 2026
+AtCoder Heuristic Contest(AHC)に挑戦したい人、もっとスコアを上げたい人に向けて、考察と改善の流れを解説する入門書
+
 ### ゲームで学ぶ探索アルゴリズム実践入門～木探索とメタヒューリスティクス
 [https://gihyo.jp/book/2023/978-4-297-13360-3](https://gihyo.jp/book/2023/978-4-297-13360-3)
 ![ゲームで学ぶ探索アルゴリズム実践入門](portforio/img/bigcards/bigcards_thunder_book.jpg){type=special}
-技術評論社
+技術評論社 / 2023
 ゲームを題材に、探索アルゴリズムの重要性と魅力を楽しく学ぶための入門書
 
 ### AHC典型解法シリーズ
@@ -29,6 +35,13 @@ Qiita
 id: speaking
 icon: portforio/img/icons/speak.png
 ## Speaking
+
+### AtCoder Conference 2026 ゲスト登壇
+https://atcoder.jp/contests/atcoderconference2026
+![AtCoder Conference 2026](portforio/img/bigcards/bigcards_atcoder_conference2026.png){type=special}
+AtCoder株式会社 / 2026
+AtCoderが主催する年に一度の競技プログラミングの祭典にゲストとして登壇
+YouTuber "岩井星人"のAHC初参戦を面白おかしく振り返った
 
 ### TOYOTA AHC 至高のアルゴリズム解説会
 https://atcoder.jp/contests/TOYOTA_AHCSupremeAlgorithmExplanatoryMeeting
@@ -51,7 +64,7 @@ AHCの楽しさや魅力を気軽に体験できる、初心者向けのオン�
 https://mamezou.connpass.com/event/185864/
 ![](portforio/img/cards/cards_mamezou.png)
 株式会社豆蔵 / 2020
-ゲームで学ぶ探索アルゴリズム実践入門の前身となった記事
+格闘ゲームを題材に、ゲームAI開発へのアプローチを解説
 
 ### 世界四連覇AIエンジニアが教える「探索アルゴリズム」の魅力
 https://speakerdeck.com/thunderc/shi-jie-si-lian-ba-aienziniagajiao-eru-tan-suo-arugorizumu-nomei-li
@@ -62,6 +75,10 @@ https://speakerdeck.com/thunderc/shi-jie-si-lian-ba-aienziniagajiao-eru-tan-suo-
 ### AtCoderの公式生放送「あーだこーだー」第71回
 https://www.youtube.com/watch?v=7y5JT91QpRo
 ![](portforio/img/cards/cards_aadacoder.png)
+
+### AtCoderの公式生放送「あーだこーだー」第104回
+https://www.youtube.com/watch?v=3ZL6opgcz3o
+![](portforio/img/cards/cards_aadacoder104.png)
 
 
 
@@ -83,7 +100,7 @@ IEEE Conference on Games で開催された、格闘ゲームAIを開発する�
 ### 第４回 空戦AIチャレンジ 総合優勝
 ![](portforio/img/bigcards/bigcards_kusen.avif){type=special}
 SIGNATE で開催された、防衛装備庁が主催するマルチエージェントの対戦型AIコンテスト。参加登録チーム数1680と大規模で、過去3大会を連覇中の参加者もおり、非常にレベルの高いコンテストだった。
-Spakona社との協力の元、カリキュラム学習を用いたAIを開発した。<br>自身は学習相手としての非学習エージェントの開発を主に担当した。
+Spakona社との協力のもと、カリキュラム学習を用いたAIを開発した。<br>自身は学習相手としての非学習エージェントの開発を主に担当した。
 
 ### AI Snakes Competition 2020 優勝
 ![](portforio/img/cards/cards_snake.png)
@@ -103,12 +120,12 @@ Spakona社との協力の元、カリキュラム学習を用いたAIを開発�
 
 ### Geometry Friends Competition: Circle Track 2023 優勝
 ![](portforio/img/cards/cards_geo.png)
-物理演算を持ちいた、物体をゴールに運ぶゲームのAIを開発し、時間を競う。
-盤面をグリッド上に離散化し、探索空間を狭める工夫をした。
+物理演算を用いた、物体をゴールに運ぶゲームのAIを開発し、時間を競う。
+盤面をグリッド状に離散化し、探索空間を狭める工夫をした。
 
 ### VGC AI Competition : Championship Track 2024 優勝
 ![](portforio/img/cards/cards_vgc.png)
-複数のモンスターを選んでパーティーを組み、各モンスター4つの技を用いたターン性RPGのAIを開発し、勝敗を競う。
+複数のモンスターを選んでパーティーを組み、各モンスター4つの技を用いたターン制RPGのAIを開発し、勝敗を競う。
 弱点や特殊能力を考慮しながら相手を倒すためにかかるターン数の期待値をDPで計算し、パーティ編成と技選択に利用した。
 
 ### その他の受賞歴
@@ -166,7 +183,7 @@ icon: portforio/img/icons/medal.png
 ### HEROZアワード
 HEROZ株式会社
 HEROZが掲げる5つの行動指針「No.1」「尖る」「挑戦」「スピード」「粘る」を社内で最も満たしていた社員が受賞する。
-ゲームAIコンペティション"Fighting Game AI competiton"での四連覇や、ゲームAI開発プロジェクトでの業務貢献が評価された。
+ゲームAIコンペティション"Fighting Game AI Competition"での四連覇や、ゲームAI開発プロジェクトでの業務貢献が評価された。
 
 ### MVPJ賞
 HEROZ株式会社
@@ -197,6 +214,11 @@ AHCの形式に対応したローカルテスタも同梱しており、AHCの�
 ![](portforio/img/bigcards/bigcards_maze.png){type=special}
 one_player_maze/one_player_maze.html
 ゲームで学ぶ探索アルゴリズム実践入門で紹介したゲームをweb上で遊ぶことができる
+
+### VOLDECADE
+![VOLDECADE](game/voldecade/assets/design/fabicon/fabicon.png){type=special}
+game/voldecade/index.html
+2体の術者を操作する戦術グリッドゲーム
 
 ### 五燈のレガリア
 ![](game/regalia/assets/share/regalia-card.webp){type=special}
